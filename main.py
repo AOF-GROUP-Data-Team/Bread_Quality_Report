@@ -1,6 +1,6 @@
 # >>> AOF recipient guard — never send to removed area managers (added by step2b)
 import os as _aof_os, re as _aof_re, smtplib as _aof_smtplib
-_AOF_BLOCKED = ('a.alsharif@aofgroup.com', 'n.alzahrani@aofgroup.com')
+_AOF_BLOCKED = ('a.alsharif@aofgroup.com', 'n.alzahrani@aofgroup.com', 'a.suliman@aofgroup.com')
 def _aof_blocked(addr):
     return any(b in str(addr).lower() for b in _AOF_BLOCKED)
 for _aof_k, _aof_v in list(_aof_os.environ.items()):
@@ -56,7 +56,7 @@ RECIPIENTS_TO   = ["a.alminshawi@aofgroup.com","a.abduldim@aofgroup.com","a.omar
                    "m.alghazali@aofgroup.com","m.alsaghir@aofgroup.com","n.joshe@aofgroup.com",
                    "m.alhuaydar@aofgroup.com","i.mostafa@aofgroup.com",
                    "a.alarabi@aofgroup.com","s.poudel@aofgroup.com","a.mahmud@aofgroup.com",
-                   "a.suliman@aofgroup.com","m.emad@aofgroup.com","a.banafe@aofgroup.com","s.mansuri@aofgroup.com",
+                   "m.emad@aofgroup.com","a.banafe@aofgroup.com","s.mansuri@aofgroup.com",
                    "o.aljawhari@aofgroup.com","s.alharbi@aofgroup.com"]
 RECIPIENTS_CC   = ["m.hejazi@aofgroup.com","o.salahaddin@aofgroup.com","a.alsalem@aofgroup.com","omar@aofgroup.com"]
 
